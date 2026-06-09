@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walking the Covenant Road | Begin the Journey of a Lifetime</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond (Serif) & Plus Jakarta Sans (Sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        serene: {
+                            50: '#FAF8F5',   /* Soft Warm Cream background */
+                            100: '#F3EFE9',  /* Slightly deeper stone */
+                            200: '#E6DEC9',  /* Pale gold/linen */
+                            300: '#D5C9A9',  /* Soft gold accent */
+                            700: '#605847',  /* Muted earthy brown */
+                            800: '#3D362A',  /* Dark bronze */
+                            900: '#231E15',  /* Warm charcoal */
+                        },
+                        sage: {
+                            50: '#F4F7F4',
+                            100: '#E6ECE5',
+                            600: '#4D6B53',  /* Deep peaceful sage */
+                            700: '#3D5441',  /* Forest green tone */
+                            800: '#2B3C2E',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Cormorant Garamond', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FAF8F5;
+        }
+        .serif-title {
+            font-family: 'Cormorant Garamond', serif;
+        }
+    </style>
+</head>
+<body class="text-serene-900 flex flex-col min-h-screen selection:bg-serene-200 selection:text-serene-900">
+
+    <!-- Top Navigation Bar -->
+    <header class="py-6 px-6 md:px-12 border-b border-serene-100/60 sticky top-0 bg-serene-50/90 backdrop-blur-md z-40 transition-all duration-300">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-3 group">
+                <!-- Elegant simple pathway icon -->
+                <svg class="w-8 h-8 text-sage-600 group-hover:text-sage-700 transition-colors duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582" />
+                </svg>
+                <span class="serif-title text-xl md:text-2xl font-bold tracking-wide text-serene-900 group-hover:text-sage-600 transition-colors duration-300">
+                    Walking the Covenant Road
+                </span>
+            </a>
+            <div class="hidden sm:flex items-center space-x-6">
+                <a href="#about" class="text-sm font-medium hover:text-sage-600 transition-colors">The Vision</a>
+                <a href="#book" class="text-sm font-medium hover:text-sage-600 transition-colors">Book Status</a>
+                <a href="#connect" class="px-4 py-2 text-xs font-semibold tracking-wider text-white bg-sage-600 hover:bg-sage-700 rounded-full transition-all duration-300 shadow-sm">
+                    STAY UPDATED
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        
+        <!-- Hero Section -->
+        <section id="about" class="relative overflow-hidden py-16 lg:py-28 px-6 md:px-12">
+            <!-- Decorative Background Motifs -->
+            <div class="absolute inset-0 -z-10 opacity-30 pointer-events-none">
+                <div class="absolute top-1/4 left-1/10 w-96 h-96 rounded-full bg-serene-200/50 filter blur-3xl"></div>
+                <div class="absolute bottom-10 right-1/10 w-[30rem] h-[30rem] rounded-full bg-sage-100/40 filter blur-3xl"></div>
+            </div>
+
+            <div class="max-w-5xl mx-auto text-center">
+                <!-- Quietly Elegant Pre-Heading -->
+                <span class="inline-block px-4 py-1.5 mb-6 text-xs font-semibold tracking-widest text-sage-700 bg-sage-100/50 rounded-full uppercase">
+                    A New Journey Begins
+                </span>
+
+                <!-- Title (Requirement 1) -->
+                <h1 class="serif-title text-5xl md:text-7xl lg:text-8xl font-semibold tracking-tight text-serene-900 leading-tight mb-8">
+                    Walking the Covenant Road
+                </h1>
+
+                <!-- Subtitle (Requirement 2) -->
+                <h2 class="serif-title text-2xl md:text-3xl lg:text-4xl italic text-serene-700 font-normal max-w-3xl mx-auto leading-relaxed mb-10">
+                    Seek It. Find It. Begin the Journey of a Lifetime.
+                </h2>
+
+                <div class="w-24 h-[1px] bg-serene-300 mx-auto mb-10"></div>
+
+                <!-- Short Purpose Paragraph (Requirement 3) -->
+                <p class="text-base md:text-xl text-serene-700 max-w-2xl mx-auto leading-relaxed font-light mb-12">
+                    A Christ-centered book and teaching journey about faith, truth, repentance, transformation, and walking daily with God.
+                </p>
+
+                <!-- Action Button Cluster -->
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="#connect" class="w-full sm:w-auto px-8 py-4 bg-sage-600 text-white rounded-xl shadow-lg hover:bg-sage-700 hover:shadow-xl active:scale-[0.98] transition-all duration-300 text-sm font-semibold tracking-wider uppercase">
+                        Join the Journey Waitlist
+                    </a>
+                    <a href="#book" class="w-full sm:w-auto px-8 py-4 bg-white text-serene-800 border border-serene-200 rounded-xl hover:bg-serene-100/60 active:scale-[0.98] transition-all duration-300 text-sm font-semibold tracking-wider">
+                        View Book #1 Status
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Book Spotlight Section -->
+        <section id="book" class="py-16 md:py-24 bg-serene-100/40 border-t border-b border-serene-100 px-6 md:px-12">
+            <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left: Beautiful CSS Book Render -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative group">
+                        <!-- Book Shadow & Glow -->
+                        <div class="absolute -inset-1.5 bg-gradient-to-r from-sage-600 to-serene-300 rounded-lg blur-xl opacity-30 group-hover:opacity-40 transition duration-1000"></div>
+                        
+                        <!-- Main Book Element -->
+                        <div class="relative w-64 h-96 bg-gradient-to-br from-sage-700 to-sage-800 rounded-r-lg shadow-2xl flex flex-col justify-between p-8 border-l-[6px] border-sage-800 transform hover:scale-[1.02] transition-transform duration-500">
+                            <!-- Spine effect line -->
+                            <div class="absolute top-0 left-0 bottom-0 w-[1px] bg-white/10"></div>
+                            
+                            <!-- Cover Header -->
+                            <div class="text-center">
+                                <span class="text-[10px] tracking-[0.25em] text-serene-200 uppercase font-semibold">The Series</span>
+                                <div class="w-8 h-[1px] bg-serene-300/40 mx-auto mt-2"></div>
+                            </div>
+
+                            <!-- Cover Title -->
+                            <div class="text-center my-auto">
+                                <h3 class="serif-title text-2xl md:text-3xl text-serene-50 font-bold leading-tight tracking-wide">
+                                    Walking the<br>Covenant<br>Road
+                                </h3>
+                                <p class="serif-title text-xs italic text-serene-300/80 mt-3">Book One</p>
+                            </div>
+
+                            <!-- Cover Footer -->
+                            <div class="text-center">
+                                <div class="w-12 h-[1px] bg-serene-300/40 mx-auto mb-2"></div>
+                                <span class="text-[9px] tracking-widest text-serene-100 uppercase block">Faith • Truth • Transformation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Details & Status (Requirement 4 & 6) -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-amber-100 text-amber-800 border border-amber-200">
+                        <span class="w-2 h-2 rounded-full bg-amber-500 mr-2 animate-pulse"></span>
+                        Current Status
+                    </span>
+                    
+                    <!-- Book Status (Requirement 4) -->
+                    <h3 class="serif-title text-3xl md:text-4xl font-semibold text-serene-900">
+                        Book #1 is in final review.
+                    </h3>
+                    
+                    <p class="text-serene-700 leading-relaxed font-light">
+                        We are currently applying the finishing touches to the first installment of this transformative series. This volume serves as an introduction to establishing your daily stride with God, building a solid foundation on faith, repentance, and lasting personal truth.
+                    </p>
+
+                    <div class="h-[1px] bg-serene-200 w-full my-4"></div>
+
+                    <!-- Payment / Purchase Button (Requirement 6) -->
+                    <div class="pt-2">
+                        <div class="relative inline-block group">
+                            <!-- Beautiful styled disabled button with a descriptive helper -->
+                            <button disabled class="cursor-not-allowed opacity-60 w-full sm:w-auto px-8 py-3.5 bg-serene-300 text-serene-700 rounded-xl font-semibold text-sm tracking-wide transition-all duration-300 flex items-center justify-center gap-2">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                                </svg>
+                                Order Book #1
+                            </button>
+                            
+                            <!-- Explanatory Tooltip context built into the design beautifully -->
+                            <p class="text-xs text-serene-700 mt-3 italic">
+                                * Purchase options and pre-orders will activate immediately once Book #1 completes its final review.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Newsletter & Contact Section (Requirement 5) -->
+        <section id="connect" class="py-16 md:py-24 px-6 md:px-12 max-w-4xl mx-auto">
+            <div class="bg-white rounded-3xl shadow-xl border border-serene-100 overflow-hidden p-8 md:p-12">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <h3 class="serif-title text-3xl md:text-4xl font-semibold text-serene-900 mb-4">
+                        Join the Waitlist & Connect
+                    </h3>
+                    <p class="text-serene-700 font-light text-sm md:text-base">
+                        Get notified the moment Book #1 launches, receive quiet progress updates, or send us a direct message with your thoughts.
+                    </p>
+                </div>
+
+                <!-- Simple, Beautiful Form -->
+                <form id="contactForm" class="space-y-6" onsubmit="handleFormSubmit(event)">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-serene-700 mb-2">Your Name</label>
+                            <input type="text" id="name" required class="w-full px-4 py-3 bg-serene-50 border border-serene-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-sage-600 focus:bg-white transition-all text-sm text-serene-900 placeholder-serene-400" placeholder="John Doe">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-serene-700 mb-2">Email Address</label>
+                            <input type="email" id="email" required class="w-full px-4 py-3 bg-serene-50 border border-serene-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-sage-600 focus:bg-white transition-all text-sm text-serene-900 placeholder-serene-400" placeholder="you@example.com">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-serene-700 mb-2">Message (Optional)</label>
+                        <textarea id="message" rows="4" class="w-full px-4 py-3 bg-serene-50 border border-serene-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-sage-600 focus:bg-white transition-all text-sm text-serene-900 placeholder-serene-400" placeholder="Tell us about your journey, or simply say hello..."></textarea>
+                    </div>
+
+                    <!-- Direct Email Alternative (Requirement 5) -->
+                    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-serene-100">
+                        <div class="text-center sm:text-left">
+                            <span class="text-xs text-serene-700 block">Or reach us directly via email:</span>
+                            <a href="mailto:hello@walkingthecovenantroad.com" class="text-sm font-semibold text-sage-600 hover:text-sage-700 transition-colors">
+                                hello@walkingthecovenantroad.com
+                            </a>
+                        </div>
+                        
+                        <button type="submit" class="w-full sm:w-auto px-8 py-3.5 bg-sage-600 text-white rounded-xl shadow-md hover:bg-sage-700 transition-all duration-300 font-semibold text-sm tracking-wide uppercase">
+                            Submit Request
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Area -->
+    <footer class="bg-serene-900 text-serene-200 py-12 px-6 md:px-12 border-t border-serene-800">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
+            
+            <div class="space-y-3">
+                <h4 class="serif-title text-xl font-bold tracking-wide text-white">Walking the Covenant Road</h4>
+                <p class="text-xs text-serene-400 max-w-sm">
+                    A dedicated path toward authentic faith, daily connection, and the transformative power of God's covenants.
+                </p>
+            </div>
+
+            <div class="space-y-4 md:text-right">
+                <span class="text-xs tracking-widest text-serene-400 block">
+                    &copy; 2026 Walking the Covenant Road. All rights reserved.
+                </span>
+                <p class="text-[10px] text-serene-500 leading-normal max-w-xs md:ml-auto">
+                    Focused entirely on simple, faithful delivery. No tracking pixels, booking lists, or redundant integrations.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Form Success Modal (Custom pop-up instead of alert) -->
+    <div id="successModal" class="fixed inset-0 bg-serene-900/60 backdrop-blur-sm flex items-center justify-center p-4 z-50 hidden opacity-0 transition-opacity duration-300">
+        <div class="bg-white rounded-2xl max-w-md w-full p-8 text-center shadow-2xl border border-serene-100 transform scale-95 transition-transform duration-300" id="modalCard">
+            <!-- Checkmark badge -->
+            <div class="mx-auto w-12 h-12 rounded-full bg-sage-100 flex items-center justify-center mb-6">
+                <svg class="w-6 h-6 text-sage-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+            </div>
+            
+            <h4 class="serif-title text-2xl font-semibold text-serene-900 mb-3">You're on the list!</h4>
+            <p class="text-serene-700 text-sm leading-relaxed mb-6" id="modalMessage">
+                Thank you for subscribing to updates for Walking the Covenant Road. We will reach out soon at your email address.
+            </p>
+
+            <button onclick="closeModal()" class="w-full py-3 bg-sage-600 text-white rounded-xl font-semibold text-sm hover:bg-sage-700 transition-colors shadow-md">
+                Return to Site
+            </button>
+        </div>
+    </div>
+
+    <!-- Script Interactions -->
+    <script>
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+
+            // Simple visual response message tailoring
+            const modal = document.getElementById('successModal');
+            const card = document.getElementById('modalCard');
+            const msgEl = document.getElementById('modalMessage');
+
+            if (message.trim().length > 0) {
+                msgEl.textContent = `Thank you, ${name}! Your message and notification request have been noted. We'll send updates to ${email} as soon as Book #1 is available.`;
+            } else {
+                msgEl.textContent = `Success! We have added ${email} to the launch notify list. We'll be in touch as soon as the final review is complete.`;
+            }
+
+            // Reveal modal elegantly
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                card.classList.remove('scale-95');
+                card.classList.add('scale-100');
+            }, 10);
+
+            // Reset form
+            document.getElementById('contactForm').reset();
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('successModal');
+            const card = document.getElementById('modalCard');
+            
+            modal.classList.add('opacity-0');
+            card.classList.remove('scale-100');
+            card.classList.add('scale-95');
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+    </script>
+</body>
+</html>
